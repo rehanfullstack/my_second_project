@@ -1,0 +1,5 @@
+# wap to find are of rectangle
+l=int(input("Enter a length:"))
+b=int(input("Enter a breadth:"))
+a=l*b
+print("Area =",a)

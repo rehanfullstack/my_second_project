@@ -1,0 +1,3 @@
+Hello, this is c2 file!
+This is the second line
+THis is the tird line

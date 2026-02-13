@@ -1,0 +1,11 @@
+ls = [1,2,3,4,5,6,7]
+print (ls)
+ls.append(100)
+print(ls)
+ls.sort()
+print(ls)
+ls.remove(1)
+print(ls)
+ls.reverse()
+print(ls)
+print(ls.pop())
